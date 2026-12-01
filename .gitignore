@@ -1,0 +1,17 @@
+# Configuración local
+.env
+.env.*
+!.env.example
+!.env.sonar.example
+
+# Dependencias y artefactos
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.scannerwork/
+reports/
+test-results/
+gitleaks-report*
+report-task.txt
+*.log
